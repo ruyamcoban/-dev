@@ -1,0 +1,102 @@
+# 🐍 Python Etkinlik Kitabı Ödev
+# Hazırlayan: Rüya Çoban
+# Üniversite: Ardahan Üniversitesi
+
+# -----------------------------------------------------------
+# 1. Python’a Giriş
+print("Merhaba Python! Ardahan Üniversitesi - Rüya Çoban")
+
+# -----------------------------------------------------------
+# 2. Kaçış Karakterleri (Escape Characters)
+print("Satır1\nSatır2\t-> Bu bir sekme boşluğu içerir.")
+
+# -----------------------------------------------------------
+# 3. String Formatlama
+isim = "Rüya"
+okul = "Ardahan Üniversitesi"
+print(f"Benim adım {isim}, {okul} öğrencisiyim.")
+
+# -----------------------------------------------------------
+# 4. String Metodları
+metin = "python harika"
+print(metin.upper())  # Tüm harfleri büyük yapar
+
+# -----------------------------------------------------------
+# 5. Değişken Çıktısı
+yas = 19
+print("Yaşım:", yas)
+
+# -----------------------------------------------------------
+# 6. String Dilimleme (Slicing)
+kelime = "ARDHAN"
+print(kelime[0:3])  # Çıktı: ARD
+
+# -----------------------------------------------------------
+# 7. String Birleştirme
+ad = "Rüya"
+soyad = "Çoban"
+print(ad + " " + soyad)
+
+# -----------------------------------------------------------
+# 8. Değişken İsimlendirme
+ogrenci_adi = "Rüya Çoban"  # Anlamlı isim kullanmak doğru olur
+print(ogrenci_adi)
+
+# -----------------------------------------------------------
+# 9. Tip Dönüşümü (Casting)
+sayi = "10"
+print(int(sayi) + 5)  # String’i integer’a çevirme
+
+# -----------------------------------------------------------
+# 10. Yorumlar (Comments)
+# Bu bir yorum satırıdır.
+print("Yorumlar kodun çalışmasını etkilemez.")
+
+# -----------------------------------------------------------
+# 11. Veri Tipleri
+x = 5           # int
+y = 5.7         # float
+z = "Python"    # str
+print(type(x), type(y), type(z))
+
+# -----------------------------------------------------------
+# 12. Sayılar (Numbers)
+a = 12
+b = 4
+print(a * b)
+
+# -----------------------------------------------------------
+# 13. Sayı Çıktısı
+print("Toplam:", 8 + 7)
+
+# -----------------------------------------------------------
+# 14. Print Fonksiyonu
+print("Python’da ekrana yazı yazdırmak için print kullanılır.")
+
+# -----------------------------------------------------------
+# 15. İfadeler (Statements)
+x = 10
+if x > 5:
+    print("x 5’ten büyüktür.")
+
+# -----------------------------------------------------------
+# 16. Stringler (Detaylı)
+mesaj = "Ardahan Üniversitesi"
+print(mesaj.lower())  # Tüm harfleri küçük yapar
+print(len(mesaj))     # Karakter sayısını verir
+
+# -----------------------------------------------------------
+# 17. Python Sözdizimi
+if True:
+    print("Python sözdizimi girintiye dikkat eder.")
+
+# -----------------------------------------------------------
+# 18. Çoklu Değişken Atama
+a, b, c = 3, 5, 7
+print(a + b + c)
+
+# -----------------------------------------------------------
+# 19. Değişkenler (Temel)
+isim = "Rüya"
+yas = 20
+print(isim, "bugün", yas, "yaşında.")
